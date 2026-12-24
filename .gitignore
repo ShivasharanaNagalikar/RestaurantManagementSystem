@@ -25,6 +25,7 @@ out/
 *.idb
 *.ipch
 *.tlog
-
+# Visual Studio resource editor cache
+*.aps
 # Temporary project files
 Restaura.49c3deb8/
