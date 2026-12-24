@@ -1,0 +1,30 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+Debug/
+Release/
+x64/
+x86/
+out/
+[Bb]in/
+[Oo]bj/
+
+# Compiled files
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.pch
+*.idb
+*.ipch
+*.tlog
+
+# Temporary project files
+Restaura.49c3deb8/
