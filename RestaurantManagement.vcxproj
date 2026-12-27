@@ -140,24 +140,32 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Beverage.cpp" />
+    <ClCompile Include="ConsoleUI.cpp" />
     <ClCompile Include="FusionRestaurant.cpp" />
     <ClCompile Include="IndianRestaurant.cpp" />
     <ClCompile Include="MainCourse.cpp" />
     <ClCompile Include="Menu.cpp" />
     <ClCompile Include="MenuItem.cpp" />
     <ClCompile Include="MexicanRestaurant.cpp" />
+    <ClCompile Include="Order.cpp" />
+    <ClCompile Include="OrderItem.cpp" />
+    <ClCompile Include="OrderManager.cpp" />
     <ClCompile Include="Restaurant.cpp" />
     <ClCompile Include="RestaurantManagement.cpp" />
     <ClCompile Include="Snack.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Beverage.h" />
+    <ClInclude Include="ConsoleUI.h" />
     <ClInclude Include="FusionRestaurant.h" />
     <ClInclude Include="IndianRestaurant.h" />
     <ClInclude Include="MainCourse.h" />
     <ClInclude Include="Menu.h" />
     <ClInclude Include="MenuItem.h" />
     <ClInclude Include="MexicanRestaurant.h" />
+    <ClInclude Include="Order.h" />
+    <ClInclude Include="OrderItem.h" />
+    <ClInclude Include="OrderManager.h" />
     <ClInclude Include="resource.h" />
     <ClInclude Include="Restaurant.h" />
     <ClInclude Include="Snack.h" />

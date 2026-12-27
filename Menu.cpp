@@ -60,3 +60,14 @@ bool Menu::containsItem(int id) const
 
 	return false;
 }
+
+const MenuItem* Menu::getItemById(int itemId) const
+{
+	for (const auto& item : items)
+	{
+		if (item->getItemID() == itemId)
+			return item.get();
+	}
+
+	return nullptr;
+}
